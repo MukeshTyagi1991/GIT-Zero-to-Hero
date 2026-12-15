@@ -119,3 +119,21 @@ git status (all the commit message and log comes from master barch to your dev b
 
 
 Head is the latest commit of any branch 
+
+
+# What are the U and M file markers in Visual Studio Code?
+A - Added (This is a new file that has been added to the repository)
+
+M - Modified (An existing file has been changed)
+
+D - Deleted (a file has been deleted)
+
+U - Untracked (The file is new or has been changed but has not been added to the repository yet)
+
+C - Conflict (There is a conflict in the file)
+
+R - Renamed (The file has been renamed)
+
+S - Submodule (In repository exists another subrepository)
+
+T - Typechange (The file changed from symlink to regular file, or visa versa)
