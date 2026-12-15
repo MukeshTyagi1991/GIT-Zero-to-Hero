@@ -131,6 +131,8 @@ D - Deleted (a file has been deleted)
 U - Untracked (The file is new or has been changed but has not been added to the repository yet)
 
 C - Conflict (There is a conflict in the file)
+<img width="603" height="371" alt="image" src="https://github.com/user-attachments/assets/ac16367a-b2ff-453d-a8bd-66a5c43f73d5" />
+
 
 R - Renamed (The file has been renamed)
 
